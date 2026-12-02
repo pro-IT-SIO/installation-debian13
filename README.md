@@ -15,7 +15,7 @@ Installer Debian 13 avec l'installateur graphique dans la VM créée à l'atelie
 |---|---|
 | Système | Debian 13.7 « Trixie », 64 bits, ISO DVD officielle |
 | Machine | VM VMware Workstation · 4 cœurs, 4 Go RAM, disque 100 Go, NAT |
-| Contexte | TP BTS SIO SISR, H3 Hitema, décembre 2026 |
+| Contexte | TP BTS SIO SISR, H3 Hitema, décembre 2025 |
 | Compétences | 5.2 Déployer un service · 6.1 Mettre en place son environnement d'apprentissage |
 
 ## 🧭 Les 26 étapes en 6 temps
